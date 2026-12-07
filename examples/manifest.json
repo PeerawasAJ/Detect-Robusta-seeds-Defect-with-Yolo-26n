@@ -1,0 +1,199 @@
+{
+  "model": "Robust V3",
+  "interpretation": "Colored polygons and labels are model predictions, not ground truth. Images are original saved overlays, not AI-generated illustrations.",
+  "examples": [
+    {
+      "path": "examples/pi/mixed_proximity_overlap_001.jpg",
+      "image_name": "mixed_proximity_overlap_001.jpg",
+      "runtime": "Raspberry Pi aarch64; Robust V3 NCNN FP32",
+      "input_kind": "synthetic Mixed arrangement",
+      "profile": "overlap",
+      "reference_objects": 9,
+      "predicted_objects": 9,
+      "class_correct_iou50": 9,
+      "matched_iou50": 9,
+      "mean_iou": 0.9615833004773793,
+      "counts": {
+        "good": 2,
+        "parchment": 2,
+        "husk": 3,
+        "immature": 2
+      },
+      "sha256": "942c32a0811ca9ecd0eb4a707057ad2823e7d498c1f95e60f9211212057c2e1b",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "overlay": "original saved prediction overlay; unmodified"
+    },
+    {
+      "path": "examples/pi/mixed_proximity_touching_001.jpg",
+      "image_name": "mixed_proximity_touching_001.jpg",
+      "runtime": "Raspberry Pi aarch64; Robust V3 NCNN FP32",
+      "input_kind": "synthetic Mixed arrangement",
+      "profile": "touching",
+      "reference_objects": 9,
+      "predicted_objects": 9,
+      "class_correct_iou50": 8,
+      "matched_iou50": 9,
+      "mean_iou": 0.9641250477837962,
+      "counts": {
+        "husk": 3,
+        "parchment": 2,
+        "good": 3,
+        "immature": 1
+      },
+      "sha256": "835f56c0c9242b7635a6a87e2bb0e285653834f7d8f0ba0568290467dd0d203f",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "overlay": "original saved prediction overlay; unmodified"
+    },
+    {
+      "path": "examples/pi/mixed_proximity_tiny_gap_001.jpg",
+      "image_name": "mixed_proximity_tiny_gap_001.jpg",
+      "runtime": "Raspberry Pi aarch64; Robust V3 NCNN FP32",
+      "input_kind": "synthetic Mixed arrangement",
+      "profile": "tiny_gap",
+      "reference_objects": 9,
+      "predicted_objects": 9,
+      "class_correct_iou50": 8,
+      "matched_iou50": 9,
+      "mean_iou": 0.9610477501691792,
+      "counts": {
+        "husk": 3,
+        "parchment": 2,
+        "good": 3,
+        "immature": 1
+      },
+      "sha256": "157a3ea36a66133ee150e561d584a03353549f9ae20c09abcda3c2fd7a35cc98",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "overlay": "original saved prediction overlay; unmodified"
+    },
+    {
+      "path": "examples/pi/mixed_proximity_overlap_003.jpg",
+      "image_name": "mixed_proximity_overlap_003.jpg",
+      "runtime": "Raspberry Pi aarch64; Robust V3 NCNN FP32",
+      "input_kind": "synthetic Mixed arrangement",
+      "profile": "overlap",
+      "reference_objects": 30,
+      "predicted_objects": 30,
+      "class_correct_iou50": 23,
+      "matched_iou50": 30,
+      "mean_iou": 0.9465816919376622,
+      "counts": {
+        "husk": 7,
+        "black": 9,
+        "good": 3,
+        "immature": 7,
+        "parchment": 4
+      },
+      "sha256": "930e8856642c3a1b5759861cbec0bed3ac3a7efc4a7a251530fb7699162ddbc7",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "overlay": "original saved prediction overlay; unmodified"
+    },
+    {
+      "path": "examples/pi/mixed_proximity_touching_003.jpg",
+      "image_name": "mixed_proximity_touching_003.jpg",
+      "runtime": "Raspberry Pi aarch64; Robust V3 NCNN FP32",
+      "input_kind": "synthetic Mixed arrangement",
+      "profile": "touching",
+      "reference_objects": 30,
+      "predicted_objects": 30,
+      "class_correct_iou50": 21,
+      "matched_iou50": 30,
+      "mean_iou": 0.9569332070850126,
+      "counts": {
+        "husk": 8,
+        "black": 8,
+        "immature": 10,
+        "good": 2,
+        "parchment": 2
+      },
+      "sha256": "7ff251db7b85df371cdb92aa45800c8e6984524cb5ffdcf3118ff0aa36a6a4cf",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "overlay": "original saved prediction overlay; unmodified"
+    },
+    {
+      "path": "examples/pi/mixed_proximity_tiny_gap_003.jpg",
+      "image_name": "mixed_proximity_tiny_gap_003.jpg",
+      "runtime": "Raspberry Pi aarch64; Robust V3 NCNN FP32",
+      "input_kind": "synthetic Mixed arrangement",
+      "profile": "tiny_gap",
+      "reference_objects": 30,
+      "predicted_objects": 30,
+      "class_correct_iou50": 23,
+      "matched_iou50": 30,
+      "mean_iou": 0.9576064817409317,
+      "counts": {
+        "husk": 7,
+        "immature": 9,
+        "black": 9,
+        "parchment": 3,
+        "good": 2
+      },
+      "sha256": "4fe4958557da25b27e59509a0cee0a201ecfec43119ce3222b4bc71e2864796e",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "overlay": "original saved prediction overlay; unmodified"
+    },
+    {
+      "path": "examples/pi/mixed_proximity_overlap_002.jpg",
+      "image_name": "mixed_proximity_overlap_002.jpg",
+      "runtime": "Raspberry Pi aarch64; Robust V3 NCNN FP32",
+      "input_kind": "synthetic Mixed arrangement",
+      "profile": "overlap",
+      "reference_objects": 18,
+      "predicted_objects": 20,
+      "class_correct_iou50": 13,
+      "matched_iou50": 17,
+      "mean_iou": 0.8274951991644652,
+      "counts": {
+        "shell": 5,
+        "broken": 7,
+        "black": 5,
+        "good": 2,
+        "parchment": 1
+      },
+      "sha256": "fb8f6b5448a9e5ead2836bb94c909027948aa65aa04675ce75d280294e680010",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "overlay": "original saved prediction overlay; unmodified"
+    },
+    {
+      "path": "examples/real_photo/Mixed_grid6.jpg",
+      "image_name": "Mixed_grid6.jpg",
+      "runtime": "PC; Robust V3 NCNN FP32",
+      "input_kind": "real Day 3 validation photograph",
+      "predicted_objects": 9,
+      "counts": {
+        "parchment": 3,
+        "husk": 1,
+        "black": 2,
+        "good": 2,
+        "shell": 1
+      },
+      "sha256": "ea42b099626debb95f419a2d5e7caef349d4ff4e6b74de2f9182a6632d8a2811",
+      "dimensions": [
+        3072,
+        4096
+      ],
+      "overlay": "original saved prediction overlay; unmodified",
+      "note": "This validation photo was used during model selection; not an independent test."
+    }
+  ]
+}

@@ -6,6 +6,47 @@ for Raspberry Pi CPU inference.
 
 Classes: `black`, `broken`, `good`, `husk`, `immature`, `parchment`, `shell`.
 
+## Detection examples
+
+Original saved **Robust V3 predictions**, with instance masks and `id:class`
+labels. Colors and labels show the model output, not ground truth. Click an
+image to view it at full resolution. The model weights were not changed.
+
+### Raspberry Pi — synthetic Mixed arrangements
+
+These are selected overlays from the 108-image Pi test described below.
+Each row uses the same source beans in three different arrangements.
+
+| Reference beans | Partial overlap | Touching | Very small gaps |
+|---|---|---|---|
+| 9 | ![Pi prediction: 9 beans with overlap](examples/pi/mixed_proximity_overlap_001.jpg) | ![Pi prediction: 9 touching beans](examples/pi/mixed_proximity_touching_001.jpg) | ![Pi prediction: 9 beans with tiny gaps](examples/pi/mixed_proximity_tiny_gap_001.jpg) |
+| 30 | ![Pi prediction: 30 beans with overlap](examples/pi/mixed_proximity_overlap_003.jpg) | ![Pi prediction: 30 touching beans](examples/pi/mixed_proximity_touching_003.jpg) | ![Pi prediction: 30 beans with tiny gaps](examples/pi/mixed_proximity_tiny_gap_003.jpg) |
+
+Matching the reference count does not mean every class is correct. Per-example
+counts and class/IoU evaluation results are recorded in [examples/manifest.json](examples/manifest.json).
+
+<details>
+<summary>Counting failure example: 18 reference beans, 20 predicted instances</summary>
+
+This overlapping arrangement produced extra predicted instances. The actual
+Pi output has 17 reference objects matched at IoU >= 0.5 and 13 were also
+assigned the correct class.
+
+![Pi prediction showing over-counting under overlap](examples/pi/mixed_proximity_overlap_002.jpg)
+
+</details>
+
+<details>
+<summary>Real-photo example: Mixed_grid6.jpg — 9 predicted beans</summary>
+
+This is a real Day 3 validation photograph processed by V3 on the PC, rather
+than a synthetic arrangement. It was used during model selection, so it is
+shown for illustration rather than as an independent accuracy test.
+
+![Robust V3 prediction on a real coffee bean photograph](examples/real_photo/Mixed_grid6.jpg)
+
+</details>
+
 ## Model files
 
 - `team_02_day3/weights/best.pt`: the final Robust V3 checkpoint.
@@ -68,7 +109,8 @@ new-bean test, organizer accuracy score, or a guarantee of field performance.
 integration used in the competition on 2026-11-20. It supports `--event` and
 prompts for credentials locally. The URLs and rehearsal defaults are historical
 competition settings; check the service owner's current settings before live use.
-No credentials, training datasets, test images or generated results are included.
+No credentials, training datasets or raw test-image collections are included.
+A small selection of documented prediction overlays is included under `examples/`.
 
 The package README records the original competition instructions and the
 checkpoint averaging command. See `python team_02_day3/client.py --help`
