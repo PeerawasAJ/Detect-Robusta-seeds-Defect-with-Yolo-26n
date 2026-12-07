@@ -1,0 +1,56 @@
+{
+  "backend": "ncnn",
+  "model_file": "square_ncnn_model",
+  "models": [
+    {
+      "shape": [
+        640,
+        640
+      ],
+      "model_file": "square_ncnn_model",
+      "files_sha256": {
+        "model.ncnn.param": "0395a5a8c32c5fb8fa08003b1385b08453b2d4666f48f00a5aad572a422a1c1f",
+        "model.ncnn.bin": "642d1df12f73a9b482bfcae8bec38c3a5b45bb871adbd887fa54464799f8f079",
+        "metadata.yaml": "0653225ce60b6b050914f686fbedcedc35665567b94729bf46e20de9308547b2"
+      }
+    },
+    {
+      "shape": [
+        640,
+        480
+      ],
+      "model_file": "portrait_ncnn_model",
+      "files_sha256": {
+        "model.ncnn.param": "3db0d4b97291262ff42c3317c488e7bee07771d2468ba5def51ef65de6a1626b",
+        "model.ncnn.bin": "adf14bad80798e2b8433570e50aeeca8fbe627d37dc0002176570b2d29a628e5",
+        "metadata.yaml": "4f57fb88e71925e7205e1dcd0ee5b13ba15dea0d04dc62f466de1064f862479e"
+      }
+    },
+    {
+      "shape": [
+        480,
+        640
+      ],
+      "model_file": "landscape_ncnn_model",
+      "files_sha256": {
+        "model.ncnn.param": "3dad01b8200352795ff632518331484fe9f04840dda7c6224ca3281198634686",
+        "model.ncnn.bin": "3eb9d6db3fd16b9a96040fe8ede5f88aa5d6ad8807f61ed97ec1437c73f9151d",
+        "metadata.yaml": "28769d4a745d185b5434babd492ddd72a9048a6fb85d651b0ba1db1365d578f7"
+      }
+    }
+  ],
+  "classes": [
+    "black",
+    "broken",
+    "good",
+    "husk",
+    "immature",
+    "parchment",
+    "shell"
+  ],
+  "imgsz": 640,
+  "confidence": 0.25,
+  "minimum_unclaimed_fraction": 0.25,
+  "cpu_threads": 4,
+  "source_pt_sha256": "0c3ec5e1b8a94cd131cb6494e69b9c6e12a68cc354de66629161cb5dd6ba0e27"
+}

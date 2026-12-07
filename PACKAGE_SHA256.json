@@ -1,0 +1,66 @@
+{
+  "team_02_day3/client.py": {
+    "bytes": 24103,
+    "sha256": "178b7975e43a225f5a09c68cd152320189d79359b505bc1df376c76a0b623c19"
+  },
+  "team_02_day3/infer.py": {
+    "bytes": 21169,
+    "sha256": "0010b7d726586d1297eba7270096890e7f9c070e3e14eaa5b87037f39f4381de"
+  },
+  "team_02_day3/README.md": {
+    "bytes": 8140,
+    "sha256": "cc4e7a5b17079b16cd3401a56279e65d1da254637b1d9d5542a9e25715ef4b7d"
+  },
+  "team_02_day3/requirements.txt": {
+    "bytes": 114,
+    "sha256": "d44dd200c637835a75d8bf21c3ec33ef82a7ee113c99604f9d1e7984419e5169"
+  },
+  "team_02_day3/train.py": {
+    "bytes": 1750,
+    "sha256": "880f195eb61fe93d9a4ffe0f79f4915e1305f0b56ff9fa52d98a67ee16ed725e"
+  },
+  "team_02_day3/weights/best.pt": {
+    "bytes": 6633525,
+    "sha256": "0c3ec5e1b8a94cd131cb6494e69b9c6e12a68cc354de66629161cb5dd6ba0e27"
+  },
+  "team_02_day3/weights/config.json": {
+    "bytes": 1697,
+    "sha256": "e9ce1b7f6a9b83aa1535b91cc7c42edbece75dfacc124700e0dbd06052c7b4e1"
+  },
+  "team_02_day3/weights/landscape_ncnn_model/metadata.yaml": {
+    "bytes": 620,
+    "sha256": "28769d4a745d185b5434babd492ddd72a9048a6fb85d651b0ba1db1365d578f7"
+  },
+  "team_02_day3/weights/landscape_ncnn_model/model.ncnn.bin": {
+    "bytes": 10897036,
+    "sha256": "3eb9d6db3fd16b9a96040fe8ede5f88aa5d6ad8807f61ed97ec1437c73f9151d"
+  },
+  "team_02_day3/weights/landscape_ncnn_model/model.ncnn.param": {
+    "bytes": 29675,
+    "sha256": "3dad01b8200352795ff632518331484fe9f04840dda7c6224ca3281198634686"
+  },
+  "team_02_day3/weights/portrait_ncnn_model/metadata.yaml": {
+    "bytes": 620,
+    "sha256": "4f57fb88e71925e7205e1dcd0ee5b13ba15dea0d04dc62f466de1064f862479e"
+  },
+  "team_02_day3/weights/portrait_ncnn_model/model.ncnn.bin": {
+    "bytes": 10897036,
+    "sha256": "adf14bad80798e2b8433570e50aeeca8fbe627d37dc0002176570b2d29a628e5"
+  },
+  "team_02_day3/weights/portrait_ncnn_model/model.ncnn.param": {
+    "bytes": 29675,
+    "sha256": "3db0d4b97291262ff42c3317c488e7bee07771d2468ba5def51ef65de6a1626b"
+  },
+  "team_02_day3/weights/square_ncnn_model/metadata.yaml": {
+    "bytes": 620,
+    "sha256": "0653225ce60b6b050914f686fbedcedc35665567b94729bf46e20de9308547b2"
+  },
+  "team_02_day3/weights/square_ncnn_model/model.ncnn.bin": {
+    "bytes": 10922236,
+    "sha256": "642d1df12f73a9b482bfcae8bec38c3a5b45bb871adbd887fa54464799f8f079"
+  },
+  "team_02_day3/weights/square_ncnn_model/model.ncnn.param": {
+    "bytes": 29675,
+    "sha256": "0395a5a8c32c5fb8fa08003b1385b08453b2d4666f48f00a5aad572a422a1c1f"
+  }
+}

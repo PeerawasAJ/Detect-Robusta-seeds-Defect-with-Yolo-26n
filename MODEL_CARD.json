@@ -1,0 +1,87 @@
+{
+  "name": "Robust V3 averaged",
+  "architecture": "YOLO26n-seg",
+  "classes": [
+    "black",
+    "broken",
+    "good",
+    "husk",
+    "immature",
+    "parchment",
+    "shell"
+  ],
+  "checkpoint": "team_02_day3/weights/best.pt",
+  "checkpoint_sha256": "0c3ec5e1b8a94cd131cb6494e69b9c6e12a68cc354de66629161cb5dd6ba0e27",
+  "runtime": "NCNN FP32",
+  "input_shapes": [
+    [
+      640,
+      640
+    ],
+    [
+      640,
+      480
+    ],
+    [
+      480,
+      640
+    ]
+  ],
+  "training_method": "0.5 * Robust V2 baseline + 0.1 each of epoch12, epoch15, epoch6, epoch9 and last from the prior 18-epoch run",
+  "averaging_optimizer_steps": 0,
+  "validation_date": "2026-11-20",
+  "pi_validation": {
+    "all": {
+      "images": 108,
+      "reference": 2052,
+      "predicted": 2059,
+      "exact_count_images": 104,
+      "count_mae": 0.06481481481481481,
+      "matched_iou50": 2050,
+      "class_correct_iou50": 1594,
+      "correct_fraction_of_reference": 0.776803118908382,
+      "mean_image_iou": 0.9525203838621062,
+      "median_latency_ms": 373.5
+    },
+    "profiles": {
+      "overlap": {
+        "images": 36,
+        "reference": 684,
+        "predicted": 691,
+        "exact_count_images": 32,
+        "count_mae": 0.19444444444444445,
+        "matched_iou50": 682,
+        "class_correct_iou50": 524,
+        "correct_fraction_of_reference": 0.7660818713450293,
+        "mean_image_iou": 0.940139516867607,
+        "median_latency_ms": 365.0
+      },
+      "tiny_gap": {
+        "images": 36,
+        "reference": 684,
+        "predicted": 684,
+        "exact_count_images": 36,
+        "count_mae": 0.0,
+        "matched_iou50": 684,
+        "class_correct_iou50": 538,
+        "correct_fraction_of_reference": 0.7865497076023392,
+        "mean_image_iou": 0.9582024168302612,
+        "median_latency_ms": 377.5
+      },
+      "touching": {
+        "images": 36,
+        "reference": 684,
+        "predicted": 684,
+        "exact_count_images": 36,
+        "count_mae": 0.0,
+        "matched_iou50": 684,
+        "class_correct_iou50": 532,
+        "correct_fraction_of_reference": 0.7777777777777778,
+        "mean_image_iou": 0.9592192178884509,
+        "median_latency_ms": 370.0
+      }
+    }
+  },
+  "evaluation_limitations": "Synthetic rearrangements of previously evaluated source photos held out from optimizer training; not independent new physical beans or organizer scores.",
+  "source_package_sha256": "01d188bb7cb165e93ac10ca13cb5492b3c4a1d8b7c5ada6ac0c0f7cd60718dd6"
+}
